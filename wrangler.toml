@@ -1,0 +1,12 @@
+name = "halovera-clean"
+main = "index.js"
+compatibility_date = "2026-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cleaning-saas-db"
+database_id = "5bbc2492-7214-4013-971b-fe60a22d69c9"
+
+[[routes]]
+pattern = "app.haloveradigital.com"
+custom_domain = true
